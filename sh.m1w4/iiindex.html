@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Semira · Biomedical & Web</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+ 
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+  <header class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-sm border-b border-gray-200/80 shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 md:px-10 py-4 flex flex-wrap items-center justify-between gap-3">
+      <a href="#" class="text-2xl font-bold tracking-tight text-indigo-700">
+        Semira<span class="text-gray-400">.</span>
+      </a>
+      <nav class="flex flex-wrap items-center gap-5 text-sm font-medium text-gray-700">
+        <a href="#home" class="hover:text-indigo-600 transition-colors">Home</a>
+        <a href="#about" class="hover:text-indigo-600 transition-colors">About</a>
+        <a href="#projects" class="hover:text-indigo-600 transition-colors">Projects</a>
+        <a href="#contact" class="hover:text-indigo-600 transition-colors">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="pt-28 pb-12 px-6 md:px-10 max-w-6xl mx-auto">
+
+    <section id="home" class="scroll-mt-24 mb-20">
+      <div class="flex flex-col md:flex-row items-center gap-10">
+        <div class="flex-1">
+          <div class="inline-block bg-indigo-100 text-indigo-700 text-xs font-semibold px-4 py-1.5 rounded-full uppercase tracking-wide mb-4">
+            👋 welcome
+          </div>
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+            Hello! I’m <span class="text-indigo-600">Semira</span>
+          </h1>
+          <p class="text-lg md:text-xl text-gray-700 mt-4 max-w-2xl leading-relaxed">
+            I am a <strong>Biomedical Engineering student</strong> with a passion for 
+            <span class="text-indigo-600 font-medium">web development</span>, 
+            programming, and medical technology. I enjoy learning new technologies 
+            and creating responsive websites using <strong>HTML</strong> and 
+            <strong>CSS</strong>.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="#projects" class="px-7 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg font-semibold shadow-md shadow-indigo-200 transition-colors">
+              View my work
+            </a>
+            <a href="#contact" class="px-7 py-3 border border-gray-300 hover:border-indigo-400 rounded-lg font-semibold text-gray-700 hover:text-indigo-600 transition-colors">
+              Let’s connect
+            </a>
+          </div>
+        </div>
+        <div class="flex-shrink-0 mt-6 md:mt-0">
+          <div class="w-48 h-48 md:w-56 md:h-56 rounded-full bg-gradient-to-br from-indigo-100 to-purple-100 flex items-center justify-center text-7xl shadow-lg shadow-indigo-200/50">
+           <img src="./photo_2026-06-06_06-21-43 (2).jpg" alt="semira profile" class="w-48 h-48 md:w-56 md:h-56 rounded-full bg-gradient-to-br from-indigo-100 to-purple-100 flex items-center justify-center text-7xl shadow-lg shadow-indigo-200/50">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="scroll-mt-24 mb-20">
+      <div class="border-t border-gray-200 pt-12">
+        <div class="flex items-center gap-3 mb-6">
+          
+          <h2 class="text-3xl font-bold text-gray-800">About me</h2>
+        </div>
+        <div class="grid md:grid-cols-5 gap-8">
+          <div class="md:col-span-3 space-y-4 text-gray-700 leading-relaxed">
+            <p class="text-lg">
+              I’m Semira, a Biomedical Engineering student with a deep curiosity for 
+              how technology can improve healthcare. I’m equally passionate about 
+              <strong>web development</strong> — I love turning ideas into clean, 
+              responsive interfaces.
+            </p>
+            <p>
+              I started my coding journey with HTML and CSS, and I’m now exploring 
+              Tailwind CSS to build faster and more consistent designs. My goal is 
+              to bridge the gap between medicine and user-friendly digital tools.
+            </p>
+            <p class="bg-indigo-50/70 p-5 rounded-xl border border-indigo-100 text-indigo-800">
+              ✨ <span class="font-semibold">Currently learning:</span> HTML, 
+              CSS, and medical device interfaces.
+            </p>
+          </div>
+          <div class="md:col-span-2 bg-gray-50/80 p-6 rounded-2xl border border-gray-200">
+            <h3 class="font-bold text-lg mb-3 flex items-center gap-2">
+              Skills & tools
+            </h3>
+            <ul class="space-y-2 text-sm text-gray-700">
+              <li class="flex items-center gap-2"><span class="text-indigo-500">▹</span> HTML & CSS</li>
+              <li class="flex items-center gap-2"><span class="text-indigo-500">▹</span> Tailwind CSS</li>
+              <li class="flex items-center gap-2"><span class="text-indigo-500">▹</span> Proteus simulation</li>
+              <li class="flex items-center gap-2"><span class="text-indigo-500">▹</span> Biomedical basics</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="scroll-mt-24 mb-20">
+      <div class="border-t border-gray-200 pt-12">
+        <div class="flex items-center gap-3 mb-8">
+          <h2 class="text-3xl font-bold text-gray-800">Projects</h2>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+          <!-- project 1 -->
+          <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow border border-gray-200 flex flex-col">
+            <div class="h-40 bg-gradient-to-br from-indigo-200 to-purple-200 flex items-center justify-center text-5xl">🏥</div>
+            <div class="p-5 flex-1 flex flex-col">
+              <h3 class="font-bold text-xl">Medical project</h3>
+              <p class="text-sm text-gray-600 mt-1 flex-1">simulated a medical electronic circuit in proteus to validate functionality and improve design accuracy before physical implementation</p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span class="text-xs px-3 py-1 bg-indigo-100 text-indigo-700 rounded-full font-medium">proteus</span>
+                <span class="text-xs px-3 py-1 bg-indigo-100 text-indigo-700 rounded-full font-medium">Matlab</span>
+              </div>
+            </div>
+          </div>
+          <!-- project 2 -->
+          <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow border border-gray-200 flex flex-col">
+            <div class="h-40 bg-gradient-to-br from-emerald-200 to-teal-200 flex items-center justify-center text-5xl">📋</div>
+            <div class="p-5 flex-1 flex flex-col">
+              <h3 class="font-bold text-xl">TO DO LIST APP</h3>
+              <p class="text-sm text-gray-600 mt-1 flex-1">A simple and responsive to do list application that helps users organise and manage daily tasks efficiently</p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span class="text-xs px-3 py-1 bg-indigo-100 text-indigo-700 rounded-full font-medium">HTML</span>
+                <span class="text-xs px-3 py-1 bg-indigo-100 text-indigo-700 rounded-full font-medium">HTML + JAVASCRIPT BASICS</span>
+              </div>
+            </div>
+          </div>
+          <!-- project 3 -->
+          <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-shadow border border-gray-200 flex flex-col">
+            <div class="h-40 bg-gradient-to-br from-amber-200 to-orange-200 flex items-center justify-center text-5xl">🌙</div>
+            <div class="p-5 flex-1 flex flex-col">
+              <h3 class="font-bold text-xl">QURAN MOOD MATCHER</h3>
+              <p class="text-sm text-gray-600 mt-1 flex-1">A web application developed during the NSDA Hackathon that suggests relevant Quran verses based on a user's mood, offering comfort, guidance, and reflection.</p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span class="text-xs px-3 py-1 bg-indigo-100 text-indigo-700 rounded-full font-medium">HTML</span>
+                <span class="text-xs px-3 py-1 bg-indigo-100 text-indigo-700 rounded-full font-medium">CSS + JAVASCRIPT</span>
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="text-center text-sm text-gray-500 mt-8 border-t border-gray-100 pt-6">
+          ✨ More projects coming soon — I’m currently building with pure HTML and CSS.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="scroll-mt-24">
+      <div class="border-t border-gray-200 pt-12">
+        <h1 class="text-3xl font-bold text-gray-800 flex items-center gap-3 mb-6">
+          <span>📬</span> Contact me :-
+        </h1>
+        <div class="bg-gray-50/80 p-8 rounded-2xl border border-gray-200 max-w-3xl">
+          <p class="text-gray-700 text-lg mb-6">
+            I love to hear from you — whether it is about a project, collaboration, 
+            or just a friendly chat about biomedical engineering and web tech.
+          </p>
+          <!-- social icons list (exactly as provided) -->
+          <ul class="flex flex-wrap items-center gap-5 text-3xl text-gray-600">
+            <a href="https://instagram.com/Sem_oumer" target="_blank" class="social-icon text-pink-600 hover:text-pink-800 transition-colors">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://t.me/Rania3412" target="_blank" class="social-icon text-blue-500 hover:text-blue-700 transition-colors">
+              <i class="fa-brands fa-telegram"></i>
+            </a>
+            <a href="https://facebook.com/sem" target="_blank" class="social-icon text-blue-600 hover:text-blue-800 transition-colors">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+            <a href="https://x.com/sem" target="_blank" class="social-icon text-gray-700 hover:text-gray-900 transition-colors">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/Semira Umer." target="_blank" class="social-icon text-blue-700 hover:text-blue-900 transition-colors">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="mailto:semiraoumer769@gmail.com" target="_blank" class="social-icon text-red-500 hover:text-red-700 transition-colors">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </ul>
+        </div>
+      </div>
+    </section>
+   </main>
+  <footer class="border-t border-gray-200 bg-gray-50/60 py-6 px-6 md:px-10 mt-8">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-3 text-sm text-gray-500">
+      <span>© 2026 Semira — Biomedical Engineering &  Web</span>
+      <span class="flex gap-5">
+        <a href="#home" class="hover:text-indigo-600 transition-colors">Home</a>
+        <a href="#about" class="hover:text-indigo-600 transition-colors">About</a>
+        <a href="#projects" class="hover:text-indigo-600 transition-colors">Projects</a>
+        <a href="#contact" class="hover:text-indigo-600 transition-colors">Contact</a>
+      </span>
+    </div>
+  </footer>
+
+</body>
+</html>
